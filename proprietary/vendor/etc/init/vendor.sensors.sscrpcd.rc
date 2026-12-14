@@ -34,4 +34,5 @@ service vendor.sensors /vendor/bin/sscrpcd sensorspd
     user system
     group system wakelock
     capabilities BLOCK_SUSPEND
+    setenv ADSP_LIBRARY_PATH ";/system/lib/rfsa/adsp;/system/vendor/lib/rfsa/adsp;/dsp;/vendor/dsp;/odm/lib/rfsa/adsp;/vendor/lib/rfsa/adsp"
 

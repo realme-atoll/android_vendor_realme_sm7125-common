@@ -25,8 +25,7 @@ service oppo_diag_mdlog_nrt /system/system_ext/bin/oppo_diag_mdlog -c -b -u
 
 #Zhengpeng@NETWORK.RF,1213568,2013/11/4, Add for create opponvitems dir
 on boot
-    mkdir /data/opponvitems  0771 radio radio
-    write /proc/sys/fs/suid_dumpable 1
+    mkdir /data/opponvitems  0771 radio radio encryption=Attempt
     setprop persist.vendor.radio.force_on_dc true
     chmod 0664 /dev/mdmreason
     chown system system /dev/mdmreason
