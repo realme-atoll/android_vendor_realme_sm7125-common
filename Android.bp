@@ -7,9 +7,8 @@ soong_namespace {
 	imports: [
 		"device/realme/sm7125-common",
 		"hardware/qcom-caf/sm8150",
-		"hardware/qcom-caf/wlan",
+		"vendor/qcom/opensource/commonsys-intf/display",
 		"vendor/qcom/opensource/dataservices",
-		"vendor/qcom/opensource/display",
 	],
 }
 
@@ -289,6 +288,7 @@ cc_prebuilt_library_shared {
 		},
 	},
 	compile_multilib: "32",
+	check_elf_files: false,
 	prefer: true,
 	soc_specific: true,
 }
@@ -302,7 +302,7 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm: {
 			srcs: ["proprietary/vendor/lib/soundfx/libswdap.so"],
-			shared_libs: ["liblog", "libutils", "libcutils", "libaudioutils", "libhidlbase", "libstagefright_foundation-v33", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["liblog", "libutils", "libcutils", "libaudioutils", "libhidlbase", "libstagefright_foundation", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "32",
